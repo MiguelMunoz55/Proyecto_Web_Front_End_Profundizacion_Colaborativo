@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrientaCarrera — ¿Qué quieres estudiar?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="contenedor">
+      <div class="navbar__inner">
+        <a href="#inicio" class="navbar__logo">Orienta<span>Carrera</span></a>
+        <ul class="navbar__menu">
+          <li><a href="#carreras">Carreras</a></li>
+          <li><a href="#test">Test Vocacional</a></li>
+          <li><a href="#universidades">Universidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero seccion-inicio">
+    <div class="contenedor">
+      <div class="hero__contenido">
+        <span class="hero__etiqueta">🎓 ODS 4 — Educación de Calidad</span>
+        <h1>¿No sabes qué<br /><span>carrera elegir?</span></h1>
+        <p>
+          OrientaCarrera te ayuda a descubrir tu vocación, explorar opciones
+          universitarias en Colombia y tomar la mejor decisión para tu futuro.
+        </p>
+        <div class="hero__botones">
+          <a href="#test" class="btn-primario">Hacer el test vocacional</a>
+          <a href="#carreras" class="btn-secundario">Ver carreras</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRERAS -->
+  <section id="carreras" class="seccion-carreras u-bloque">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Explora las <span>carreras</span></h2>
+      <p class="subtitulo-seccion">Conoce las áreas más demandadas del mercado laboral colombiano y sus salidas profesionales.</p>
+
+      <div class="grid-carreras">
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">💻</span>
+          <h3 class="carrera-card__nombre">Ingeniería de Sistemas</h3>
+          <p class="carrera-card__duracion">10 semestres</p>
+          <p class="carrera-card__desc">Desarrollo de software, inteligencia artificial, ciberseguridad y gestión de infraestructura tecnológica.</p>
+        </div>
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">⚕️</span>
+          <h3 class="carrera-card__nombre">Medicina</h3>
+          <p class="carrera-card__duracion">12 semestres</p>
+          <p class="carrera-card__desc">Diagnóstico, tratamiento y prevención de enfermedades. Una de las carreras con mayor impacto social.</p>
+        </div>
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">⚖️</span>
+          <h3 class="carrera-card__nombre">Derecho</h3>
+          <p class="carrera-card__duracion">10 semestres</p>
+          <p class="carrera-card__desc">Defensa de derechos, asesoría jurídica, litigio y consultoría empresarial e institucional.</p>
+        </div>
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">📊</span>
+          <h3 class="carrera-card__nombre">Administración de Empresas</h3>
+          <p class="carrera-card__duracion">8 semestres</p>
+          <p class="carrera-card__desc">Gestión organizacional, finanzas, marketing y emprendimiento en el sector público y privado.</p>
+        </div>
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">🎨</span>
+          <h3 class="carrera-card__nombre">Diseño Gráfico</h3>
+          <p class="carrera-card__duracion">8 semestres</p>
+          <p class="carrera-card__desc">Comunicación visual, identidad de marca, UX/UI y producción audiovisual y multimedia.</p>
+        </div>
+
+        <div class="carrera-card">
+          <span class="carrera-card__icono">🌱</span>
+          <h3 class="carrera-card__nombre">Ingeniería Ambiental</h3>
+          <p class="carrera-card__duracion">10 semestres</p>
+          <p class="carrera-card__desc">Gestión de recursos naturales, sostenibilidad, tratamiento de residuos y consultoría ambiental.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEST VOCACIONAL -->
+  <section id="test" class="seccion-test u-bloque">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Test <span>vocacional</span></h2>
+      <p class="subtitulo-seccion">Responde 3 preguntas rápidas y te recomendaremos una carrera acorde a tu perfil.</p>
+
+      <div class="test-contenedor">
+
+        <div class="pregunta">
+          <p class="pregunta__texto">1. ¿Qué actividad disfrutas más en tu tiempo libre?</p>
+          <div class="pregunta__opciones">
+            <label><input type="radio" name="p1" value="tech" /> Programar, armar dispositivos o jugar videojuegos</label>
+            <label><input type="radio" name="p1" value="arte" /> Dibujar, diseñar, crear contenido o escuchar música</label>
+            <label><input type="radio" name="p1" value="social" /> Ayudar a otros, voluntariado o actividades comunitarias</label>
+            <label><input type="radio" name="p1" value="negocios" /> Emprender, vender o gestionar proyectos</label>
+          </div>
+        </div>
+
+        <div class="pregunta">
+          <p class="pregunta__texto">2. ¿Cuál es tu materia favorita en el colegio?</p>
+          <div class="pregunta__opciones">
+            <label><input type="radio" name="p2" value="tech" /> Matemáticas o Física</label>
+            <label><input type="radio" name="p2" value="arte" /> Artes o Literatura</label>
+            <label><input type="radio" name="p2" value="social" /> Biología o Ciencias Sociales</label>
+            <label><input type="radio" name="p2" value="negocios" /> Economía o Emprendimiento</label>
+          </div>
+        </div>
+
+        <div class="pregunta">
+          <p class="pregunta__texto">3. ¿En qué ambiente de trabajo te imaginas en el futuro?</p>
+          <div class="pregunta__opciones">
+            <label><input type="radio" name="p3" value="tech" /> Frente a una pantalla resolviendo problemas complejos</label>
+            <label><input type="radio" name="p3" value="arte" /> En un estudio creativo o agencia de diseño</label>
+            <label><input type="radio" name="p3" value="social" /> Hospitales, colegios o entidades del gobierno</label>
+            <label><input type="radio" name="p3" value="negocios" /> En una empresa propia o liderando equipos</label>
+          </div>
+        </div>
+
+        <button class="btn-test" onclick="calcularTest()">Ver mi resultado 🎯</button>
+
+        <div class="resultado-test" id="resultado">
+          <h3 id="resultado-titulo"></h3>
+          <p id="resultado-desc"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIVERSIDADES -->
+  <section id="universidades" class="seccion-universidades u-bloque">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Universidades en <span>Colombia</span></h2>
+      <p class="subtitulo-seccion">Algunas de las instituciones más reconocidas donde puedes estudiar tu carrera ideal.</p>
+
+      <div class="grid-universidades">
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad Nacional de Colombia</p>
+          <p class="uni-card__ciudad">📍 Bogotá</p>
+          <p class="uni-card__tipo">Pública</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad de los Andes</p>
+          <p class="uni-card__ciudad">📍 Bogotá</p>
+          <p class="uni-card__tipo">Privada</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad de Antioquia</p>
+          <p class="uni-card__ciudad">📍 Medellín</p>
+          <p class="uni-card__tipo">Pública</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Pontificia Universidad Javeriana</p>
+          <p class="uni-card__ciudad">📍 Bogotá / Cali</p>
+          <p class="uni-card__tipo">Privada</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad del Valle</p>
+          <p class="uni-card__ciudad">📍 Cali</p>
+          <p class="uni-card__tipo">Pública</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad EAFIT</p>
+          <p class="uni-card__ciudad">📍 Medellín</p>
+          <p class="uni-card__tipo">Privada</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Unipanamericana</p>
+          <p class="uni-card__ciudad">📍 Bogotá</p>
+          <p class="uni-card__tipo">Privada</p>
+        </div>
+
+        <div class="uni-card">
+          <p class="uni-card__nombre">Universidad Distrital</p>
+          <p class="uni-card__ciudad">📍 Bogotá</p>
+          <p class="uni-card__tipo">Pública</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion-contacto u-bloque">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">¿Tienes <span>preguntas?</span></h2>
+      <p class="subtitulo-seccion">Escríbenos y un orientador académico te ayudará a resolver tus dudas.</p>
+
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <h3>Estamos aquí para ayudarte</h3>
+          <p>Este proyecto nació de la necesidad de guiar a los jóvenes colombianos en una de las decisiones más importantes de su vida. No dejes que la desinformación decida por ti.</p>
+          <span class="ods-badge">🌍 ODS 4 — Educación de Calidad</span>
+        </div>
+
+        <div class="contacto-form">
+          <input type="text" placeholder="Tu nombre completo" />
+          <input type="email" placeholder="Tu correo electrónico" />
+          <input type="text" placeholder="¿En qué colegio estudias?" />
+          <textarea placeholder="¿Qué carrera te interesa o qué duda tienes?"></textarea>
+          <button onclick="alert('¡Mensaje enviado! Te contactaremos pronto.')">Enviar mensaje</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>OrientaCarrera &mdash; <span>PIC Plataforma de Orientación Académica</span> · Ingeniería de Sistemas · 2026</p>
+  </footer>
+
+  <script>
+    function calcularTest() {
+      const respuestas = {
+        p1: document.querySelector('input[name="p1"]:checked'),
+        p2: document.querySelector('input[name="p2"]:checked'),
+        p3: document.querySelector('input[name="p3"]:checked'),
+      };
+
+      if (!respuestas.p1 || !respuestas.p2 || !respuestas.p3) {
+        alert('Por favor responde todas las preguntas antes de continuar.');
+        return;
+      }
+
+      const puntaje = { tech: 0, arte: 0, social: 0, negocios: 0 };
+      Object.values(respuestas).forEach(r => puntaje[r.value]++);
+
+      const max = Object.keys(puntaje).reduce((a, b) => puntaje[a] >= puntaje[b] ? a : b);
+
+      const resultados = {
+        tech:     { titulo: '💻 Ingeniería de Sistemas o Software', desc: 'Tu perfil es analítico y tecnológico. Te apasiona resolver problemas con lógica y creatividad digital. ¡El desarrollo de software o la inteligencia artificial son para ti!' },
+        arte:     { titulo: '🎨 Diseño Gráfico o Comunicación', desc: 'Tienes una mente creativa y sensibilidad estética. El diseño, la publicidad o la producción audiovisual pueden ser tu camino ideal.' },
+        social:   { titulo: '⚕️ Medicina, Psicología o Trabajo Social', desc: 'Tu vocación está en servir a los demás. Las carreras del área de la salud o las ciencias sociales se alinean perfectamente con tu perfil.' },
+        negocios: { titulo: '📊 Administración de Empresas o Economía', desc: 'Tienes espíritu emprendedor y habilidades de liderazgo. El mundo empresarial y los negocios son tu entorno natural.' },
+      };
+
+      document.getElementById('resultado-titulo').textContent = resultados[max].titulo;
+      document.getElementById('resultado-desc').textContent   = resultados[max].desc;
+
+      const res = document.getElementById('resultado');
+      res.classList.add('visible');
+      res.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  </script>
+
+</body>
+</html>
